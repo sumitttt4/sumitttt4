@@ -1,9 +1,4 @@
-<p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img src="assets/header-light.svg" alt="Sumit Sharma, design engineer" width="880">
-  </picture>
-</p>
+
 
 I build products for the web, from the first interface to the details of how it works. I shipped [Glyph](https://glyph.software), a brand-identity tool, and I make tools for people who build interfaces: Glaze, Glyph-Skill, and Slate.
 
